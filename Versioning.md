@@ -1,1 +1,3 @@
-As much as possible this project will follow [Semantic Versioning](https://semver.org/). This means that the initial release is `v0.1.0-alpha`, and the following release with updated docs/minor revisions, will be `v0.1.0-alpha.1`, `-alpha.2` etc. Next releases with updated/additional features/bugfixes will be `v0.1.1-alpha`, `v0.1.2-alpha` as appropriate.   
+As much as possible this project will follow [Semantic Versioning](https://semver.org/). This means that the initial release is `v0.1.0-alpha`, and the following release with updated docs/minor revisions, will be `v0.1.0-alpha.1`, `-alpha.2` etc. Next releases with updated/additional features/bugfixes will be `v0.1.1-alpha`, `v0.1.2-alpha` as appropriate.
+
+Ideally the version change detail in setup.py will be pushed with the PR from `development` with the changes, but this will be forgotten from time to time. 
