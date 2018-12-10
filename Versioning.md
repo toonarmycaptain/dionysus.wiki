@@ -1,0 +1,1 @@
+As much as possible this project will follow [Semantic Versioning](https://semver.org/). This means that the initial release is `v0.1.0-alpha`, and the following release with updated docs/minor revisions, will be `v0.1.0-alpha.1`, `-alpha.2` etc.   
