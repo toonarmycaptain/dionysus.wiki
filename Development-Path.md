@@ -6,7 +6,7 @@
 - [ ] Minimal/no image processing
 
 - [ ] Installable
-    - [ ] Executable
+    - [ ] Executable (at least on Windows)
     - [ ] Installs and runs in own python env
 - [ ] Some sort of plan for installing updates without losing data
 
@@ -17,6 +17,7 @@
 - Desktop based, offline or online hosted webapp?
     - Online could allow multiple users for same data (eg school/district subject departments)
     - Online would allow hosted data available across machines and remotely
+
 ### Potential advanced charts
 - Contrast classes
 - Graph scores over time
@@ -27,6 +28,15 @@
 
 ## Planned features
 ### OS native GUI for file/folder selection
+
+### Editable data
+- Need to be able to correct, modify, add/remove user data
+- [ ]  Edit classnames
+- [ ]  Edit student names and add/change/remove avatars
+- [ ]  Add/remove students from classes
+   - possible option to move from one class to another
+- possible option to have change filter through to previously created chart data. Regeneration of charts based on data and avatar files/filenames that no longer exist will otherwise be very buggy. 
+.  - might be simpler if proper database is implemented
 
 ### Set chart image save folder
 - At present images default to saving in current working directory
@@ -50,3 +60,5 @@
 - [ ] Link avatar sizing/spacing to chart features
     - Would allow dynamic cropping of axis to data - ie if all scores are > 50, 0-40 doesn't need to be in chart etc
 - [ ] Titles/class name in chart image
+
+### Implement proper database
