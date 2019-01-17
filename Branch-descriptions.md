@@ -13,7 +13,8 @@ Currently we have several semi-permanent branches. This list will be updated per
 - Codebase improvements and maintenance.
     - [new_test_coverage](https://github.com/toonarmycaptain/dionysus/tree/new_test_coverage)  
       Ideally new features will be committed with tests, but this branch is for adding new test coverage/improving existing tests, and eventually full integration tests.
-      Will be rebased on [development](https://github.com/toonarmycaptain/dionysus/tree/development) branch regularly, preferably before big PRs. Suggest basing own branch on [development](https://github.com/toonarmycaptain/dionysus/tree/development) before making PR here, to ensure new coverage works with existing repo state.   
+      Will be rebased on [development](https://github.com/toonarmycaptain/dionysus/tree/development) branch regularly, preferably before big PRs.  
+      Suggest basing own branch on [development](https://github.com/toonarmycaptain/dionysus/tree/development) before making PR here, to ensure new coverage works with existing repo state.   
     - [new_CI_coverage](https://github.com/toonarmycaptain/dionysus/tree/new_CI_coverage)
       Experiment with setup or reconfiguration CI tools before pushing to main branches.
 
