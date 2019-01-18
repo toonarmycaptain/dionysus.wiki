@@ -12,3 +12,27 @@ Inline comments on their own line should respect the limit, but comments inline 
 Clear, well documented code is the goal. 
 
 Use [type hints](https://docs.python.org/3/library/typing.html). This can be invaluable for avoiding/finding bugs!
+
+### Imports
+Generally, follow PEP8. Group `import x` and `from x import y` styles together, generally adding newlines for visual clarity, and brackets where multiple imports from one module exceed allowed line length.
+This project follows the following style:
+```
+import stdlib module
+
+from stdlib_module import function
+from subsequent_stdlib_module import another_function
+
+import third_party_module
+
+from third_party_module import function
+
+import local_application_module
+
+from local_application_module import function
+from long_local_application_module import (function_1
+                                           function_2,
+                                           function_3,
+                                           function_4,
+                                           function_5,
+                                           )
+```
