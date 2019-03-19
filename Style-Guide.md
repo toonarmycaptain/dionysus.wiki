@@ -20,8 +20,7 @@ def func(arg1: int, arg2: str):
 
     Extended description of function.
 
- eg :param param-name: param-type, description
-    :param arg1: int, description of arg1.
+    :param arg1: int, description of arg1.  # eg :param param-name: param-type, description
     :param arg2: str, description of arg2.
     :raises ValueError if arg1 is equal to arg2
 
